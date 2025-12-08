@@ -9,3 +9,5 @@ Project Description: This project uses web scraping techniques to collect book d
 Webscraped URL: Books to Scrape - http://books.toscrape.com/
 
 Collaborator: Jeffery William Gillette (jgillette@my.waketech.edu)
+
+Accepted - Jeff Gillette
